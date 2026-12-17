@@ -12,6 +12,7 @@ import { useSEO } from '@/hooks/useSEO';
 import { EditableText } from '@/components/EditableText';
 import { EditableImage } from '@/components/EditableImage';
 import { HeroBento } from '@/components/home/HeroBento';
+import { WardrobePreview } from '@/components/home/WardrobePreview';
 import { useState, useRef, useEffect, useMemo } from 'react';
 import { getPageSeo } from '@/lib/pageSeo';
 import { PROMO_ICONS } from '@/lib/promoIcons';
@@ -304,6 +305,7 @@ export default function Index() {
 
       {/* The full direction list stays visible before the mobile hero carousel. */}
       <HeroBento sets={sets} loading={setsLoading} language={language} />
+      <WardrobePreview language={language} />
 
 
 
